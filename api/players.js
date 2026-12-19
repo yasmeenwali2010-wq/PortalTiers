@@ -1,3 +1,5 @@
+process.env.UPSTASH_REDIS_REST_URL=process.env.UPSTASH_REDIS_REST_URL||process.env.KV_REST_API_URL;
+process.env.UPSTASH_REDIS_REST_TOKEN=process.env.UPSTASH_REDIS_REST_TOKEN||process.env.KV_REST_API_TOKEN;
 // GET /api/players  (read by the website)
 module.exports=async(req,res)=>{
  res.setHeader("Access-Control-Allow-Origin","*");res.setHeader("Cache-Control","no-store");
